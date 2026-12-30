@@ -1,3 +1,0 @@
-C:/Project/Test/.tmp-build/CMakeFiles/CMakeScratch/TryCompile-tezfo8/CMakeFiles/cmTC_10b6c.dir
-C:/Project/Test/.tmp-build/CMakeFiles/CMakeScratch/TryCompile-tezfo8/CMakeFiles/edit_cache.dir
-C:/Project/Test/.tmp-build/CMakeFiles/CMakeScratch/TryCompile-tezfo8/CMakeFiles/rebuild_cache.dir
